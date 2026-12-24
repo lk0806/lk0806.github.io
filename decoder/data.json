@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "synced_at": "2026-12-24 10:09:45 PM",
+  "synced_at": "2026-12-24 10:12:54 PM",
   "today": "2026-12-24",
   "tomorrow": "2026-12-25",
   "latest_declared": {
     "disawar": "53",
     "faridabad": "42",
-    "ghaziabad": "93",
+    "ghaziabad": "53",
     "gali": "90"
   },
   "market_configs": {
@@ -383,7 +383,7 @@
         "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (2) ka Rashi = 7 -> Direct Jodi 74",
         "Trick 3 (Cross Gali+Disawar): Gali Bahar (2) + Disawar Andar (7) = 9 -> 9 (Cut: 4)"
       ],
-      "generated_at": "2026-12-24 10:09:45 PM",
+      "generated_at": "2026-12-24 10:12:54 PM",
       "is_tomorrow": true,
       "target_label": "कल सुबह • 15 Nov (05:15 AM)",
       "target_badge": "कल का नंबर 🎯",
@@ -554,7 +554,7 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (0) + Prev FB Andar (6) = 6 (Cut: 1)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (0) Rashi = 5"
       ],
-      "generated_at": "2026-12-24 10:09:45 PM",
+      "generated_at": "2026-12-24 10:12:54 PM",
       "is_tomorrow": true,
       "target_label": "कल शाम • 15 Nov (06:00 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -735,7 +735,7 @@
         "Trick 2 (Cross Sum): FB Andar (6) + DS Bahar (0) = 6 (Cut: 1)",
         "Trick 3 (FB Internal Sum): 6 + 9 = 5"
       ],
-      "generated_at": "2026-12-24 10:09:45 PM",
+      "generated_at": "2026-12-24 10:12:54 PM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (08:30 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -786,8 +786,8 @@
         "total_tested": 87,
         "haruf_hits": 59,
         "haruf_hit_rate": "67.8%",
-        "crossing_hits": 13,
-        "crossing_hit_rate": "14.9%"
+        "crossing_hits": 14,
+        "crossing_hit_rate": "16.1%"
       },
       "haruf": {
         "andar": {
@@ -917,7 +917,7 @@
         "Trick 2 (Andar Confluence): GB Andar (5) + FB Andar (6) = 1 (Cut: 6)",
         "Trick 3 (GB Internal Sum): 5 + 5 = 0"
       ],
-      "generated_at": "2026-12-24 10:09:45 PM",
+      "generated_at": "2026-12-24 10:12:54 PM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (11:15 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -1517,7 +1517,7 @@
       "date": "2026-12-24",
       "disawar": "53",
       "faridabad": "42",
-      "ghaziabad": "93",
+      "ghaziabad": "53",
       "gali": "90"
     },
     {
