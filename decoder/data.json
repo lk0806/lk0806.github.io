@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "synced_at": "2026-12-27 01:53:36 AM",
+  "synced_at": "2026-12-27 01:56:45 AM",
   "today": "2026-12-27",
   "tomorrow": "2026-12-28",
   "latest_declared": {
-    "disawar": "66",
+    "disawar": "11",
     "faridabad": "98",
     "ghaziabad": "19",
     "gali": "79"
@@ -263,8 +263,8 @@
         "total_tested": 88,
         "haruf_hits": 67,
         "haruf_hit_rate": "76.1%",
-        "crossing_hits": 21,
-        "crossing_hit_rate": "23.9%"
+        "crossing_hits": 20,
+        "crossing_hit_rate": "22.7%"
       },
       "haruf": {
         "andar": {
@@ -362,17 +362,17 @@
           "29",
           "93",
           "39",
-          "91",
-          "19"
+          "98",
+          "89"
         ],
         "digit_gaps": {
           "0": 0,
-          "1": 5,
+          "1": 3,
           "2": 8,
           "3": 6,
           "4": 1,
           "5": 2,
-          "6": 3,
+          "6": 4,
           "7": 0,
           "8": 5,
           "9": 10
@@ -383,7 +383,7 @@
         "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (2) ka Rashi = 7 -> Direct Jodi 74",
         "Trick 3 (Cross Gali+Disawar): Gali Bahar (2) + Disawar Andar (7) = 9 -> 9 (Cut: 4)"
       ],
-      "generated_at": "2026-12-27 01:53:36 AM",
+      "generated_at": "2026-12-27 01:56:45 AM",
       "is_tomorrow": true,
       "target_label": "कल सुबह • 15 Nov (05:15 AM)",
       "target_badge": "कल का नंबर 🎯",
@@ -554,7 +554,7 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (0) + Prev FB Andar (6) = 6 (Cut: 1)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (0) Rashi = 5"
       ],
-      "generated_at": "2026-12-27 01:53:36 AM",
+      "generated_at": "2026-12-27 01:56:45 AM",
       "is_tomorrow": true,
       "target_label": "कल शाम • 15 Nov (06:00 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -735,7 +735,7 @@
         "Trick 2 (Cross Sum): FB Andar (6) + DS Bahar (0) = 6 (Cut: 1)",
         "Trick 3 (FB Internal Sum): 6 + 9 = 5"
       ],
-      "generated_at": "2026-12-27 01:53:36 AM",
+      "generated_at": "2026-12-27 01:56:45 AM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (08:30 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -917,7 +917,7 @@
         "Trick 2 (Andar Confluence): GB Andar (5) + FB Andar (6) = 1 (Cut: 6)",
         "Trick 3 (GB Internal Sum): 5 + 5 = 0"
       ],
-      "generated_at": "2026-12-27 01:53:36 AM",
+      "generated_at": "2026-12-27 01:56:45 AM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (11:15 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -1536,7 +1536,7 @@
     },
     {
       "date": "2026-12-27",
-      "disawar": "66",
+      "disawar": "11",
       "faridabad": "98",
       "ghaziabad": "19",
       "gali": "79"
