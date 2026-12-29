@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "synced_at": "2026-12-29 06:20:59 PM",
+  "synced_at": "2026-12-29 06:22:15 PM",
   "today": "2026-12-29",
   "tomorrow": "2026-12-30",
   "latest_declared": {
     "disawar": "82",
-    "faridabad": "69",
+    "faridabad": "21",
     "ghaziabad": "55",
     "gali": "22"
   },
@@ -383,7 +383,7 @@
         "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (2) ka Rashi = 7 -> Direct Jodi 74",
         "Trick 3 (Cross Gali+Disawar): Gali Bahar (2) + Disawar Andar (7) = 9 -> 9 (Cut: 4)"
       ],
-      "generated_at": "2026-12-29 06:20:59 PM",
+      "generated_at": "2026-12-29 06:22:15 PM",
       "is_tomorrow": true,
       "target_label": "कल सुबह • 15 Nov (05:15 AM)",
       "target_badge": "कल का नंबर 🎯",
@@ -404,29 +404,30 @@
       "last_verification": {
         "date": "2026-12-30",
         "actual": "69",
-        "predicted_single": "96",
+        "predicted_single": "92",
         "predicted_family": [
-          "14",
-          "19",
-          "41",
-          "46",
-          "64",
-          "69",
-          "91",
-          "96"
+          "24",
+          "29",
+          "42",
+          "47",
+          "74",
+          "79",
+          "92",
+          "97"
         ],
         "haruf_pool": [
-          "1",
+          "2",
           "4",
           "5",
-          "6",
+          "7",
+          "8",
           "9"
         ],
-        "status": "DIRECT SINGLE HIT 🎯",
+        "status": "HARUF PASS ✅",
         "passed": true,
         "explanation": [
           "Trick 1 (Morning Disawar Anchor): Disawar (70) -> (7+0)+2 = 9 (Cut: 4)",
-          "Trick 2 (DS+FB Cross): Disawar Bahar (0) + Prev FB Andar (6) = 6 (Cut: 1)",
+          "Trick 2 (DS+FB Cross): Disawar Bahar (0) + Prev FB Andar (2) = 2 (Cut: 7)",
           "Trick 3 (Disawar Rashi Support): DS Bahar (0) Rashi = 5"
         ]
       },
@@ -521,25 +522,25 @@
       },
       "stats": {
         "hot_numbers": [
-          "69",
           "26",
           "92",
           "99",
           "96",
-          "29"
+          "29",
+          "12"
         ],
         "cold_overdue": [
           "08",
           "80",
           "03",
           "30",
-          "02",
-          "20"
+          "07",
+          "70"
         ],
         "digit_gaps": {
           "0": 32,
-          "1": 3,
-          "2": 6,
+          "1": 1,
+          "2": 1,
           "3": 14,
           "4": 3,
           "5": 4,
@@ -554,7 +555,7 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (0) + Prev FB Andar (6) = 6 (Cut: 1)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (0) Rashi = 5"
       ],
-      "generated_at": "2026-12-29 06:20:59 PM",
+      "generated_at": "2026-12-29 06:22:15 PM",
       "is_tomorrow": true,
       "target_label": "कल शाम • 15 Nov (06:00 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -575,39 +576,39 @@
       "last_verification": {
         "date": "2026-12-29",
         "actual": "55",
-        "predicted_single": "18",
+        "predicted_single": "74",
         "predicted_family": [
-          "13",
-          "18",
-          "31",
-          "36",
-          "63",
-          "68",
-          "81",
-          "86"
+          "24",
+          "29",
+          "42",
+          "47",
+          "74",
+          "79",
+          "92",
+          "97"
         ],
         "haruf_pool": [
-          "0",
-          "1",
+          "2",
           "3",
-          "5",
-          "6",
-          "8"
+          "4",
+          "7",
+          "8",
+          "9"
         ],
-        "status": "HARUF PASS ✅",
-        "passed": true,
+        "status": "MISS ❌",
+        "passed": false,
         "explanation": [
-          "Trick 1 (FB-DS Difference): Faridabad (69) Bahar (9) - Disawar (82) Andar (8) = 1 (Cut: 6)",
-          "Trick 2 (Cross Sum): FB Andar (6) + DS Bahar (2) = 8 (Cut: 3)",
-          "Trick 3 (FB Internal Sum): 6 + 9 = 5"
+          "Trick 1 (FB-DS Difference): Faridabad (21) Bahar (1) - Disawar (82) Andar (8) = 7 (Cut: 2)",
+          "Trick 2 (Cross Sum): FB Andar (2) + DS Bahar (2) = 4 (Cut: 9)",
+          "Trick 3 (FB Internal Sum): 2 + 1 = 3"
         ]
       },
       "backtest": {
         "total_tested": 87,
-        "haruf_hits": 56,
-        "haruf_hit_rate": "64.4%",
-        "crossing_hits": 23,
-        "crossing_hit_rate": "26.4%"
+        "haruf_hits": 55,
+        "haruf_hit_rate": "63.2%",
+        "crossing_hits": 22,
+        "crossing_hit_rate": "25.3%"
       },
       "haruf": {
         "andar": {
@@ -737,7 +738,7 @@
         "Trick 2 (Cross Sum): FB Andar (6) + DS Bahar (0) = 6 (Cut: 1)",
         "Trick 3 (FB Internal Sum): 6 + 9 = 5"
       ],
-      "generated_at": "2026-12-29 06:20:59 PM",
+      "generated_at": "2026-12-29 06:22:15 PM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (08:30 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -758,38 +759,38 @@
       "last_verification": {
         "date": "2026-12-29",
         "actual": "22",
-        "predicted_single": "41",
+        "predicted_single": "67",
         "predicted_family": [
-          "14",
-          "19",
-          "41",
-          "46",
-          "64",
-          "69",
-          "91",
-          "96"
+          "12",
+          "17",
+          "21",
+          "26",
+          "62",
+          "67",
+          "71",
+          "76"
         ],
         "haruf_pool": [
           "0",
           "1",
-          "4",
+          "2",
           "6",
-          "9"
+          "7"
         ],
-        "status": "MISS ❌",
-        "passed": false,
+        "status": "HARUF PASS ✅",
+        "passed": true,
         "explanation": [
-          "Trick 1 (Night Chain GB+FB Bahar): Ghaziabad (55) Bahar (5) + Faridabad (69) Bahar (9) = 4 (Cut: 9)",
-          "Trick 2 (Andar Confluence): GB Andar (5) + FB Andar (6) = 1 (Cut: 6)",
+          "Trick 1 (Night Chain GB+FB Bahar): Ghaziabad (55) Bahar (5) + Faridabad (21) Bahar (1) = 6 (Cut: 1)",
+          "Trick 2 (Andar Confluence): GB Andar (5) + FB Andar (2) = 7 (Cut: 2)",
           "Trick 3 (GB Internal Sum): 5 + 5 = 0"
         ]
       },
       "backtest": {
         "total_tested": 87,
-        "haruf_hits": 60,
-        "haruf_hit_rate": "69.0%",
-        "crossing_hits": 12,
-        "crossing_hit_rate": "13.8%"
+        "haruf_hits": 61,
+        "haruf_hit_rate": "70.1%",
+        "crossing_hits": 13,
+        "crossing_hit_rate": "14.9%"
       },
       "haruf": {
         "andar": {
@@ -919,7 +920,7 @@
         "Trick 2 (Andar Confluence): GB Andar (5) + FB Andar (6) = 1 (Cut: 6)",
         "Trick 3 (GB Internal Sum): 5 + 5 = 0"
       ],
-      "generated_at": "2026-12-29 06:20:59 PM",
+      "generated_at": "2026-12-29 06:22:15 PM",
       "is_tomorrow": true,
       "target_label": "कल रात • 15 Nov (11:15 PM)",
       "target_badge": "कल का नंबर 🎯",
@@ -1553,7 +1554,7 @@
     {
       "date": "2026-12-29",
       "disawar": "82",
-      "faridabad": "69",
+      "faridabad": "21",
       "ghaziabad": "55",
       "gali": "22"
     },
