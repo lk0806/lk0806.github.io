@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "synced_at": "2026-12-31 12:16:30 AM",
+  "synced_at": "2026-12-31 12:19:38 AM",
   "today": "2026-12-31",
   "tomorrow": "2027-01-01",
   "latest_declared": {
@@ -51,40 +51,40 @@
       "timing": "05:15 AM",
       "target_label": "आज सुबह (05:15 AM)",
       "target_badge": "आज का नंबर",
-      "single_jodi": "51",
-      "palat": "15",
-      "haruf_andar": 5,
-      "cut_andar": 0,
-      "haruf_bahar": 1,
-      "cut_bahar": 6,
-      "solid_haruf": 1,
+      "single_jodi": "67",
+      "palat": "76",
+      "haruf_andar": 6,
+      "cut_andar": 1,
+      "haruf_bahar": 7,
+      "cut_bahar": 2,
+      "solid_haruf": 7,
       "main_jodis": [
-        "15",
-        "56",
-        "65",
-        "01"
+        "76",
+        "62",
+        "26",
+        "17"
       ],
       "support_jodis": [
-        "10",
-        "06",
+        "71",
+        "12",
         "64",
         "52"
       ],
       "family": [
-        "01",
-        "06",
-        "10",
-        "15",
-        "51",
-        "56",
-        "60",
-        "65"
+        "12",
+        "17",
+        "21",
+        "26",
+        "62",
+        "67",
+        "71",
+        "76"
       ],
       "crossing_pool": [
-        5,
-        0,
+        6,
         1,
-        6
+        7,
+        2
       ]
     },
     "faridabad": {
@@ -267,84 +267,84 @@
       },
       "haruf": {
         "andar": {
-          "primary": 5,
-          "cut": 0,
-          "label": "5 (Cut: 0)"
+          "primary": 6,
+          "cut": 1,
+          "label": "6 (Cut: 1)"
         },
         "bahar": {
-          "primary": 1,
-          "cut": 6,
-          "label": "1 (Cut: 6)"
+          "primary": 7,
+          "cut": 2,
+          "label": "7 (Cut: 2)"
         },
-        "solid_single_haruf": 1,
+        "solid_single_haruf": 7,
         "pool": [
-          5,
-          0,
+          6,
           1,
-          6
+          7,
+          2
         ],
-        "solid": 1,
+        "solid": 7,
         "crossing_pool": [
-          5,
-          0,
+          6,
           1,
-          6
+          7,
+          2
         ]
       },
       "predictions": {
-        "single_jodi": "51",
+        "single_jodi": "67",
         "main_jodis": [
-          "15",
-          "56",
-          "65",
-          "01"
+          "76",
+          "62",
+          "26",
+          "17"
         ],
         "support_jodis": [
-          "10",
-          "06",
+          "71",
+          "12",
           "64",
           "52"
         ],
         "jodi_family": [
-          "01",
-          "06",
-          "10",
-          "15",
-          "51",
-          "56",
-          "60",
-          "65"
+          "12",
+          "17",
+          "21",
+          "26",
+          "62",
+          "67",
+          "71",
+          "76"
         ],
-        "crossing_digits": "5016",
+        "crossing_digits": "6172",
         "crossing_count": 16,
         "crossing_jodis": [
-          "00",
-          "01",
-          "05",
-          "06",
-          "10",
           "11",
-          "15",
+          "12",
           "16",
-          "50",
-          "51",
-          "55",
-          "56",
-          "60",
+          "17",
+          "21",
+          "22",
+          "26",
+          "27",
           "61",
-          "65",
-          "66"
+          "62",
+          "66",
+          "67",
+          "71",
+          "72",
+          "76",
+          "77"
         ],
-        "palat": "15",
+        "palat": "76",
         "family": [
-          "01",
-          "06",
-          "10",
-          "15",
-          "51",
-          "56",
-          "60",
-          "65"
+          "12",
+          "17",
+          "21",
+          "26",
+          "62",
+          "67",
+          "71",
+          "76"
         ]
       },
       "stats": {
@@ -378,11 +378,11 @@
         }
       },
       "logic_steps": [
-        "Trick 1 (Gali Internal Sum): Gali (10) -> 1 + 0 = 1 -> Haruf 1 (Cut: 6)",
-        "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (0) ka Rashi = 5 -> Direct Jodi 51",
-        "Trick 3 (Cross Gali+Disawar): Gali Bahar (0) + Disawar Andar (6) = 6 -> 6 (Cut: 1)"
+        "Trick 1 (Gali Internal Sum): Gali (61) -> 6 + 1 = 7 -> Haruf 7 (Cut: 2)",
+        "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (1) ka Rashi = 6 -> Direct Jodi 67",
+        "Trick 3 (Cross Gali+Disawar): Gali Bahar (1) + Disawar Andar (6) = 7 -> 7 (Cut: 2)"
       ],
-      "generated_at": "2026-12-31 12:16:30 AM",
+      "generated_at": "2026-12-31 12:19:38 AM",
       "is_tomorrow": false,
       "target_label": "आज सुबह (05:15 AM)",
       "target_badge": "आज का नंबर",
@@ -553,7 +553,7 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (4) + Prev FB Andar (5) = 9 (Cut: 4)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (4) Rashi = 9"
       ],
-      "generated_at": "2026-12-31 12:16:30 AM",
+      "generated_at": "2026-12-31 12:19:38 AM",
       "is_tomorrow": false,
       "target_label": "आज शाम (06:00 PM)",
       "target_badge": "आज शाम का नंबर",
@@ -736,7 +736,7 @@
         "Trick 2 (Cross Sum): FB Andar (5) + DS Bahar (4) = 9 (Cut: 4)",
         "Trick 3 (FB Internal Sum): 5 + 8 = 3"
       ],
-      "generated_at": "2026-12-31 12:16:30 AM",
+      "generated_at": "2026-12-31 12:19:38 AM",
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (08:30 PM)",
       "target_badge": "आज रात का नंबर ⏳",
@@ -751,44 +751,43 @@
         "category": "Midnight"
       },
       "latest_declared": {
-        "value": "10",
-        "date": "2026-12-29"
+        "value": "61",
+        "date": "2026-12-30"
       },
       "last_verification": {
-        "date": "2026-12-29",
-        "actual": "10",
-        "predicted_single": "89",
+        "date": "2026-12-30",
+        "actual": "61",
+        "predicted_single": "23",
         "predicted_family": [
-          "34",
-          "39",
-          "43",
-          "48",
-          "84",
-          "89",
-          "93",
-          "98"
+          "23",
+          "28",
+          "32",
+          "37",
+          "73",
+          "78",
+          "82",
+          "87"
         ],
         "haruf_pool": [
+          "2",
           "3",
-          "4",
-          "6",
-          "8",
-          "9"
+          "7",
+          "8"
         ],
         "status": "MISS ❌",
         "passed": false,
         "explanation": [
-          "Trick 1 (Night Chain GB+FB Bahar): Ghaziabad (77) Bahar (7) + Faridabad (21) Bahar (1) = 8 (Cut: 3)",
-          "Trick 2 (Andar Confluence): GB Andar (7) + FB Andar (2) = 9 (Cut: 4)",
-          "Trick 3 (GB Internal Sum): 7 + 7 = 4"
+          "Trick 1 (Night Chain GB+FB Bahar): Ghaziabad (84) Bahar (4) + Faridabad (58) Bahar (8) = 2 (Cut: 7)",
+          "Trick 2 (Andar Confluence): GB Andar (8) + FB Andar (5) = 3 (Cut: 8)",
+          "Trick 3 (GB Internal Sum): 8 + 4 = 2"
         ]
       },
       "backtest": {
-        "total_tested": 87,
+        "total_tested": 88,
         "haruf_hits": 60,
-        "haruf_hit_rate": "69.0%",
+        "haruf_hit_rate": "68.2%",
         "crossing_hits": 12,
-        "crossing_hit_rate": "13.8%"
+        "crossing_hit_rate": "13.6%"
       },
       "haruf": {
         "andar": {
@@ -884,22 +883,22 @@
         "cold_overdue": [
           "93",
           "39",
-          "96",
-          "69",
           "95",
-          "59"
+          "59",
+          "92",
+          "29"
         ],
         "digit_gaps": {
-          "0": 0,
+          "0": 1,
           "1": 0,
-          "2": 3,
-          "3": 7,
-          "4": 2,
-          "5": 5,
-          "6": 6,
-          "7": 2,
-          "8": 1,
-          "9": 8
+          "2": 4,
+          "3": 8,
+          "4": 3,
+          "5": 6,
+          "6": 0,
+          "7": 3,
+          "8": 2,
+          "9": 9
         }
       },
       "logic_steps": [
@@ -907,7 +906,7 @@
         "Trick 2 (Andar Confluence): GB Andar (8) + FB Andar (5) = 3 (Cut: 8)",
         "Trick 3 (GB Internal Sum): 8 + 4 = 2"
       ],
-      "generated_at": "2026-12-31 12:16:30 AM",
+      "generated_at": "2026-12-31 12:19:38 AM",
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (11:15 PM)",
       "target_badge": "आज रात का नंबर ⏳",
@@ -1550,7 +1549,7 @@
       "disawar": "64",
       "faridabad": "58",
       "ghaziabad": "84",
-      "gali": null
+      "gali": "61"
     },
     {
       "date": "2026-12-31",
