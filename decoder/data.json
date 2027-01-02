@@ -1,37 +1,37 @@
 {
   "ok": true,
-  "synced_at": "2027-01-02 11:59:24 PM",
-  "today": "2027-01-02",
-  "tomorrow": "2027-01-03",
+  "synced_at": "2027-01-03 12:00:34 AM",
+  "today": "2027-01-03",
+  "tomorrow": "2027-01-04",
   "latest_declared": {
-    "disawar": "14",
-    "faridabad": "51",
-    "ghaziabad": "85",
+    "disawar": null,
+    "faridabad": null,
+    "ghaziabad": null,
     "gali": null
   },
   "market_configs": {
     "disawar": {
       "name": "Delhi Disawar",
       "time": "05:15 AM",
-      "is_tomorrow": true,
-      "target_label": "कल सुबह • 15 Nov (05:15 AM)",
-      "target_badge": "कल का नंबर 🎯",
+      "is_tomorrow": false,
+      "target_label": "आज सुबह (05:15 AM)",
+      "target_badge": "आज का नंबर",
       "target_date": "2027-01-03"
     },
     "faridabad": {
       "name": "Faridabad",
       "time": "06:00 PM",
-      "is_tomorrow": true,
-      "target_label": "कल शाम • 15 Nov (06:00 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "is_tomorrow": false,
+      "target_label": "आज शाम (06:00 PM)",
+      "target_badge": "आज शाम का नंबर",
       "target_date": "2027-01-03"
     },
     "ghaziabad": {
       "name": "Ghaziabad",
       "time": "08:30 PM",
-      "is_tomorrow": true,
-      "target_label": "कल रात • 15 Nov (08:30 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "is_tomorrow": false,
+      "target_label": "आज रात • 14 Nov (08:30 PM)",
+      "target_badge": "आज रात का नंबर ⏳",
       "target_date": "2027-01-03"
     },
     "gali": {
@@ -40,16 +40,17 @@
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (11:15 PM)",
       "target_badge": "आज रात का नंबर ⏳",
-      "target_date": "2027-01-02"
+      "target_date": "2027-01-03"
     }
   },
-  "tomorrow_predictions": {
+  "tomorrow_predictions": {},
+  "tonight_predictions": {
     "disawar": {
       "market": "disawar",
       "name": "Delhi Disawar",
       "timing": "05:15 AM",
-      "target_label": "कल सुबह • 15 Nov (05:15 AM)",
-      "target_badge": "कल का नंबर 🎯",
+      "target_label": "आज सुबह (05:15 AM)",
+      "target_badge": "आज का नंबर",
       "single_jodi": "80",
       "palat": "08",
       "haruf_andar": 8,
@@ -91,8 +92,8 @@
       "market": "faridabad",
       "name": "Faridabad",
       "timing": "06:00 PM",
-      "target_label": "कल शाम • 15 Nov (06:00 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "target_label": "आज शाम (06:00 PM)",
+      "target_badge": "आज शाम का नंबर",
       "single_jodi": "79",
       "palat": "97",
       "haruf_andar": 7,
@@ -133,8 +134,8 @@
       "market": "ghaziabad",
       "name": "Ghaziabad",
       "timing": "08:30 PM",
-      "target_label": "कल रात • 15 Nov (08:30 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "target_label": "आज रात • 14 Nov (08:30 PM)",
+      "target_badge": "आज रात का नंबर ⏳",
       "single_jodi": "09",
       "palat": "90",
       "haruf_andar": 0,
@@ -171,9 +172,7 @@
         4,
         6
       ]
-    }
-  },
-  "tonight_predictions": {
+    },
     "gali": {
       "market": "gali",
       "name": "Gali",
@@ -396,10 +395,10 @@
         "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (3) ka Rashi = 8 -> Direct Jodi 80",
         "Trick 3 (Cross Gali+Disawar): Gali Bahar (3) + Disawar Andar (1) = 4 -> 4 (Cut: 9)"
       ],
-      "generated_at": "2027-01-02 11:59:24 PM",
-      "is_tomorrow": true,
-      "target_label": "कल सुबह • 15 Nov (05:15 AM)",
-      "target_badge": "कल का नंबर 🎯",
+      "generated_at": "2027-01-03 12:00:34 AM",
+      "is_tomorrow": false,
+      "target_label": "आज सुबह (05:15 AM)",
+      "target_badge": "आज का नंबर",
       "target_date": "2027-01-03"
     },
     "faridabad": {
@@ -568,10 +567,10 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (4) + Prev FB Andar (5) = 9 (Cut: 4)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (4) Rashi = 9"
       ],
-      "generated_at": "2027-01-02 11:59:24 PM",
-      "is_tomorrow": true,
-      "target_label": "कल शाम • 15 Nov (06:00 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "generated_at": "2027-01-03 12:00:34 AM",
+      "is_tomorrow": false,
+      "target_label": "आज शाम (06:00 PM)",
+      "target_badge": "आज शाम का नंबर",
       "target_date": "2027-01-03"
     },
     "ghaziabad": {
@@ -751,10 +750,10 @@
         "Trick 2 (Cross Sum): FB Andar (5) + DS Bahar (4) = 9 (Cut: 4)",
         "Trick 3 (FB Internal Sum): 5 + 1 = 6"
       ],
-      "generated_at": "2027-01-02 11:59:24 PM",
-      "is_tomorrow": true,
-      "target_label": "कल रात • 15 Nov (08:30 PM)",
-      "target_badge": "कल का नंबर 🎯",
+      "generated_at": "2027-01-03 12:00:34 AM",
+      "is_tomorrow": false,
+      "target_label": "आज रात • 14 Nov (08:30 PM)",
+      "target_badge": "आज रात का नंबर ⏳",
       "target_date": "2027-01-03"
     },
     "gali": {
@@ -923,11 +922,11 @@
         "Trick 2 (Andar Confluence): GB Andar (8) + FB Andar (5) = 3 (Cut: 8)",
         "Trick 3 (GB Internal Sum): 8 + 5 = 3"
       ],
-      "generated_at": "2027-01-02 11:59:24 PM",
+      "generated_at": "2027-01-03 12:00:34 AM",
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (11:15 PM)",
       "target_badge": "आज रात का नंबर ⏳",
-      "target_date": "2027-01-02"
+      "target_date": "2027-01-03"
     }
   },
   "records": [
