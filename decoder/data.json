@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "synced_at": "2027-01-02 11:32:10 AM",
+  "synced_at": "2027-01-02 11:35:19 AM",
   "today": "2027-01-02",
   "tomorrow": "2027-01-03",
   "latest_declared": {
@@ -397,7 +397,7 @@
         "Trick 2 (Gali Bahar Rashi Mirror): Gali Bahar (3) ka Rashi = 8 -> Direct Jodi 80",
         "Trick 3 (Cross Gali+Disawar): Gali Bahar (3) + Disawar Andar (1) = 4 -> 4 (Cut: 9)"
       ],
-      "generated_at": "2027-01-02 11:32:10 AM",
+      "generated_at": "2027-01-02 11:35:19 AM",
       "is_tomorrow": true,
       "target_label": "कल सुबह • 15 Nov (05:15 AM)",
       "target_badge": "कल का नंबर 🎯",
@@ -579,7 +579,7 @@
         "Trick 2 (DS+FB Cross): Disawar Bahar (4) + Prev FB Andar (9) = 3 (Cut: 8)",
         "Trick 3 (Disawar Rashi Support): DS Bahar (4) Rashi = 9"
       ],
-      "generated_at": "2027-01-02 11:32:10 AM",
+      "generated_at": "2027-01-02 11:35:19 AM",
       "is_tomorrow": false,
       "target_label": "आज शाम (06:00 PM)",
       "target_badge": "आज शाम का नंबर",
@@ -751,7 +751,7 @@
         "Trick 2 (Cross Sum): FB Andar (9) + DS Bahar (4) = 3 (Cut: 8)",
         "Trick 3 (FB Internal Sum): 9 + 5 = 4"
       ],
-      "generated_at": "2027-01-02 11:32:10 AM",
+      "generated_at": "2027-01-02 11:35:19 AM",
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (08:30 PM)",
       "target_badge": "आज रात का नंबर ⏳",
@@ -934,7 +934,7 @@
         "Trick 2 (Andar Confluence): GB Andar (2) + FB Andar (9) = 1 (Cut: 6)",
         "Trick 3 (GB Internal Sum): 2 + 3 = 5"
       ],
-      "generated_at": "2027-01-02 11:32:10 AM",
+      "generated_at": "2027-01-02 11:35:19 AM",
       "is_tomorrow": false,
       "target_label": "आज रात • 14 Nov (11:15 PM)",
       "target_badge": "आज रात का नंबर ⏳",
